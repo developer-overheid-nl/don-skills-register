@@ -1,0 +1,2225 @@
+{
+  "DELETE sources": {
+    "status": 405,
+    "headers": {
+      "Allow": [
+        "GET, POST"
+      ],
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
+  },
+  "DELETE sources slash": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "GET openapi.json slash": {
+    "status": 301,
+    "headers": {
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "text/html; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Location": [
+        "/v1/openapi.json"
+      ]
+    },
+    "body": "\u003ca href=\"/v1/openapi.json\"\u003eMoved Permanently\u003c/a\u003e.\n\n"
+  },
+  "GET skill slash": {
+    "status": 301,
+    "headers": {
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "text/html; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Location": [
+        "/v1/skills/s1"
+      ]
+    },
+    "body": "\u003ca href=\"/v1/skills/s1\"\u003eMoved Permanently\u003c/a\u003e.\n\n"
+  },
+  "GET skill.md slash": {
+    "status": 301,
+    "headers": {
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "text/html; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Location": [
+        "/v1/skills/s1/skill.md"
+      ]
+    },
+    "body": "\u003ca href=\"/v1/skills/s1/skill.md\"\u003eMoved Permanently\u003c/a\u003e.\n\n"
+  },
+  "GET skills slash": {
+    "status": 301,
+    "headers": {
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "text/html; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Location": [
+        "/v1/skills"
+      ]
+    },
+    "body": "\u003ca href=\"/v1/skills\"\u003eMoved Permanently\u003c/a\u003e.\n\n"
+  },
+  "GET skills slash met prefix": {
+    "status": 301,
+    "headers": {
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "text/html; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Location": [
+        "/skills-register/v1/skills"
+      ]
+    },
+    "body": "\u003ca href=\"/skills-register/v1/skills\"\u003eMoved Permanently\u003c/a\u003e.\n\n"
+  },
+  "GET skills slash met query": {
+    "status": 301,
+    "headers": {
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "text/html; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Location": [
+        "/v1/skills?q=api"
+      ]
+    },
+    "body": "\u003ca href=\"/v1/skills?q=api\"\u003eMoved Permanently\u003c/a\u003e.\n\n"
+  },
+  "GET sources slash": {
+    "status": 301,
+    "headers": {
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "text/html; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Location": [
+        "/v1/sources"
+      ]
+    },
+    "body": "\u003ca href=\"/v1/sources\"\u003eMoved Permanently\u003c/a\u003e.\n\n"
+  },
+  "HEAD skills": {
+    "status": 405,
+    "headers": {
+      "Allow": [
+        "GET"
+      ],
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "HEAD skills slash": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "OPTIONS zonder origin": {
+    "status": 405,
+    "headers": {
+      "Allow": [
+        "GET"
+      ],
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
+  },
+  "OPTIONS zonder origin onbekend pad": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "PATCH onbekend pad": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "POST skills": {
+    "status": 405,
+    "headers": {
+      "Allow": [
+        "GET"
+      ],
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
+  },
+  "POST sources slash": {
+    "status": 307,
+    "headers": {
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Location": [
+        "/v1/sources"
+      ]
+    },
+    "body": ""
+  },
+  "PUT skill": {
+    "status": 405,
+    "headers": {
+      "Allow": [
+        "GET"
+      ],
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
+  },
+  "cors 400": {
+    "status": 400,
+    "headers": {
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Expose-Headers": [
+        "Api-Version,Link,Total-Count,Total-Pages,Per-Page,Current-Page"
+      ],
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"expected 'page' to be of type int\",\"errors\":[{\"in\":\"query\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"expected 'page' to be of type int\"}]}"
+  },
+  "cors 404": {
+    "status": 404,
+    "headers": {
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Expose-Headers": [
+        "Api-Version,Link,Total-Count,Total-Pages,Per-Page,Current-Page"
+      ],
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "cors 405": {
+    "status": 405,
+    "headers": {
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Expose-Headers": [
+        "Api-Version,Link,Total-Count,Total-Pages,Per-Page,Current-Page"
+      ],
+      "Allow": [
+        "GET, POST"
+      ],
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
+  },
+  "cors GET": {
+    "status": 200,
+    "headers": {
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Expose-Headers": [
+        "Api-Version,Link,Total-Count,Total-Pages,Per-Page,Current-Page"
+      ],
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=20\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=20\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=20\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "2"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"s1\",\"name\":\"ls-api\",\"description\":\"API Design Rules \\u003c\\u0026\\u003e\",\"repoUrl\":\"https://github.com/org/standaarden\",\"path\":\"skills/ls-api/SKILL.md\",\"plugin\":{\"id\":\"p1\",\"name\":\"standaarden\",\"version\":\"1.0.0\"},\"marketplaces\":[{\"id\":\"\u003csourceID\u003e\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"}],\"source\":{\"id\":\"\u003csourceID\u003e\",\"type\":\"marketplace\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"},\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"createdAt\":\"\u003ctime\u003e\",\"lastCrawledAt\":\"\u003ctime\u003e\"},{\"id\":\"s2\",\"name\":\"ls-dk\",\"description\":\"Digikoppeling\",\"repoUrl\":\"https://github.com/org/standaarden\",\"path\":\"skills/ls-dk/SKILL.md\",\"plugin\":{\"id\":\"p1\",\"name\":\"standaarden\",\"version\":\"1.0.0\"},\"marketplaces\":[{\"id\":\"\u003csourceID\u003e\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"}],\"source\":{\"id\":\"\u003csourceID\u003e\",\"type\":\"marketplace\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"},\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"createdAt\":\"\u003ctime\u003e\",\"lastCrawledAt\":\"\u003ctime\u003e\"}]"
+  },
+  "cors GET same origin": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=20\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=20\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=20\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "2"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"s1\",\"name\":\"ls-api\",\"description\":\"API Design Rules \\u003c\\u0026\\u003e\",\"repoUrl\":\"https://github.com/org/standaarden\",\"path\":\"skills/ls-api/SKILL.md\",\"plugin\":{\"id\":\"p1\",\"name\":\"standaarden\",\"version\":\"1.0.0\"},\"marketplaces\":[{\"id\":\"\u003csourceID\u003e\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"}],\"source\":{\"id\":\"\u003csourceID\u003e\",\"type\":\"marketplace\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"},\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"createdAt\":\"\u003ctime\u003e\",\"lastCrawledAt\":\"\u003ctime\u003e\"},{\"id\":\"s2\",\"name\":\"ls-dk\",\"description\":\"Digikoppeling\",\"repoUrl\":\"https://github.com/org/standaarden\",\"path\":\"skills/ls-dk/SKILL.md\",\"plugin\":{\"id\":\"p1\",\"name\":\"standaarden\",\"version\":\"1.0.0\"},\"marketplaces\":[{\"id\":\"\u003csourceID\u003e\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"}],\"source\":{\"id\":\"\u003csourceID\u003e\",\"type\":\"marketplace\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"},\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"createdAt\":\"\u003ctime\u003e\",\"lastCrawledAt\":\"\u003ctime\u003e\"}]"
+  },
+  "cors POST": {
+    "status": 201,
+    "headers": {
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Expose-Headers": [
+        "Api-Version,Link,Total-Count,Total-Pages,Per-Page,Current-Page"
+      ],
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10000\",\"label\":\"Geonovum\"}"
+  },
+  "cors openapi.json": {
+    "status": 200,
+    "headers": {
+      "Accept-Ranges": [
+        "bytes"
+      ],
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Expose-Headers": [
+        "Api-Version,Link,Total-Count,Total-Pages,Per-Page,Current-Page"
+      ],
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Last-Modified": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "sha256:e3a1cb7a66ea9152badd7daad8932aaacc6df51d4e7fdacd45021fe48257cdb7"
+  },
+  "cors preflight alleen origin": {
+    "status": 204,
+    "headers": {
+      "Access-Control-Allow-Headers": [
+        "Origin,Content-Length,Content-Type,Authorization,Api-Version,X-Api-Key"
+      ],
+      "Access-Control-Allow-Methods": [
+        "GET,POST,PUT,PATCH,DELETE,HEAD,OPTIONS"
+      ],
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Max-Age": [
+        "43200"
+      ],
+      "Allow": [
+        "GET"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "cors preflight onbekend pad": {
+    "status": 204,
+    "headers": {
+      "Access-Control-Allow-Headers": [
+        "Origin,Content-Length,Content-Type,Authorization,Api-Version,X-Api-Key"
+      ],
+      "Access-Control-Allow-Methods": [
+        "GET,POST,PUT,PATCH,DELETE,HEAD,OPTIONS"
+      ],
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Max-Age": [
+        "43200"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "cors preflight skills": {
+    "status": 204,
+    "headers": {
+      "Access-Control-Allow-Headers": [
+        "Origin,Content-Length,Content-Type,Authorization,Api-Version,X-Api-Key"
+      ],
+      "Access-Control-Allow-Methods": [
+        "GET,POST,PUT,PATCH,DELETE,HEAD,OPTIONS"
+      ],
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Max-Age": [
+        "43200"
+      ],
+      "Allow": [
+        "GET"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "cors preflight source": {
+    "status": 204,
+    "headers": {
+      "Access-Control-Allow-Headers": [
+        "Origin,Content-Length,Content-Type,Authorization,Api-Version,X-Api-Key"
+      ],
+      "Access-Control-Allow-Methods": [
+        "GET,POST,PUT,PATCH,DELETE,HEAD,OPTIONS"
+      ],
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Max-Age": [
+        "43200"
+      ],
+      "Allow": [
+        "GET"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "cors preflight sources": {
+    "status": 204,
+    "headers": {
+      "Access-Control-Allow-Headers": [
+        "Origin,Content-Length,Content-Type,Authorization,Api-Version,X-Api-Key"
+      ],
+      "Access-Control-Allow-Methods": [
+        "GET,POST,PUT,PATCH,DELETE,HEAD,OPTIONS"
+      ],
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Max-Age": [
+        "43200"
+      ],
+      "Allow": [
+        "GET, POST"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "cors skill.md": {
+    "status": 200,
+    "headers": {
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Expose-Headers": [
+        "Api-Version,Link,Total-Count,Total-Pages,Per-Page,Current-Page"
+      ],
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "text/markdown; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "---\nname: ls-api\n---\nBody \u003cb\u003e\u0026\u003c/b\u003e\n"
+  },
+  "database weg": {
+    "status": 500,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Internal server error\",\"status\":500,\"detail\":\"Internal server error\"}"
+  },
+  "database weg POST": {
+    "status": 500,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Internal server error\",\"status\":500,\"detail\":\"Internal server error\"}"
+  },
+  "database weg skill.md": {
+    "status": 500,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Internal server error\",\"status\":500,\"detail\":\"Internal server error\"}"
+  },
+  "dubbele slash": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "filters": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "[{\"key\":\"plugin\",\"label\":\"Plugin\",\"description\":\"De plugin waar de skill in zit\",\"type\":\"multi-select\",\"options\":[{\"value\":\"p1\",\"label\":\"Standaarden\",\"description\":null,\"count\":2,\"selected\":false}]},{\"key\":\"organisation\",\"label\":\"Organisatie\",\"description\":\"De organisatie achter de bron\",\"type\":\"multi-select\",\"options\":[{\"value\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\",\"description\":null,\"count\":2,\"selected\":false}]},{\"key\":\"source\",\"label\":\"Bron\",\"description\":\"De marketplace of repository waar de skill vandaan komt\",\"type\":\"multi-select\",\"options\":[{\"value\":\"\u003csourceID\u003e\",\"label\":\"overheid-plugins\",\"description\":null,\"count\":2,\"selected\":false}]}]"
+  },
+  "filters met selectie": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "[{\"key\":\"plugin\",\"label\":\"Plugin\",\"description\":\"De plugin waar de skill in zit\",\"type\":\"multi-select\",\"options\":[{\"value\":\"p1\",\"label\":\"p1\",\"description\":null,\"count\":0,\"selected\":true}]},{\"key\":\"organisation\",\"label\":\"Organisatie\",\"description\":\"De organisatie achter de bron\",\"type\":\"multi-select\",\"options\":[{\"value\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\",\"description\":null,\"count\":2,\"selected\":false},{\"value\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10000\",\"label\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10000\",\"description\":null,\"count\":0,\"selected\":true}]},{\"key\":\"source\",\"label\":\"Bron\",\"description\":\"De marketplace of repository waar de skill vandaan komt\",\"type\":\"multi-select\",\"options\":[]}]"
+  },
+  "filters negeert page": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "[{\"key\":\"plugin\",\"label\":\"Plugin\",\"description\":\"De plugin waar de skill in zit\",\"type\":\"multi-select\",\"options\":[{\"value\":\"p1\",\"label\":\"Standaarden\",\"description\":null,\"count\":2,\"selected\":false}]},{\"key\":\"organisation\",\"label\":\"Organisatie\",\"description\":\"De organisatie achter de bron\",\"type\":\"multi-select\",\"options\":[{\"value\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\",\"description\":null,\"count\":2,\"selected\":false}]},{\"key\":\"source\",\"label\":\"Bron\",\"description\":\"De marketplace of repository waar de skill vandaan komt\",\"type\":\"multi-select\",\"options\":[{\"value\":\"\u003csourceID\u003e\",\"label\":\"overheid-plugins\",\"description\":null,\"count\":2,\"selected\":false}]}]"
+  },
+  "filters q dubbel": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error on field 'Query' of type 'SkillFiltersParams': multiple values not supported\",\"errors\":[{\"in\":\"query\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error on field 'Query' of type 'SkillFiltersParams': multiple values not supported\"}]}"
+  },
+  "filters zonder resultaten": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "[{\"key\":\"plugin\",\"label\":\"Plugin\",\"description\":\"De plugin waar de skill in zit\",\"type\":\"multi-select\",\"options\":[]},{\"key\":\"organisation\",\"label\":\"Organisatie\",\"description\":\"De organisatie achter de bron\",\"type\":\"multi-select\",\"options\":[]},{\"key\":\"source\",\"label\":\"Bron\",\"description\":\"De marketplace of repository waar de skill vandaan komt\",\"type\":\"multi-select\",\"options\":[]}]"
+  },
+  "hoofdletters": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "onbekend pad": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "openapi.json": {
+    "status": 200,
+    "headers": {
+      "Accept-Ranges": [
+        "bytes"
+      ],
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Last-Modified": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "sha256:e3a1cb7a66ea9152badd7daad8932aaacc6df51d4e7fdacd45021fe48257cdb7"
+  },
+  "openapi.json HEAD": {
+    "status": 200,
+    "headers": {
+      "Accept-Ranges": [
+        "bytes"
+      ],
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Last-Modified": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "openapi.json POST": {
+    "status": 405,
+    "headers": {
+      "Allow": [
+        "GET, HEAD"
+      ],
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
+  },
+  "organisatie aanmaken": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10000\",\"label\":\"Geonovum\"}"
+  },
+  "organisatie dubbel": {
+    "status": 409,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Organisation already exists\",\"status\":409,\"detail\":\"organisation already exists\",\"errors\":[{\"in\":\"body\",\"location\":\"#/uri\",\"code\":\"conflict\",\"detail\":\"organisation already exists\"}]}"
+  },
+  "organisatie geen url": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: error parsing request body: Key: 'Organisation.Uri' Error:Field validation for 'Uri' failed on the 'url' tag\",\"errors\":[{\"in\":\"body\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: error parsing request body: Key: 'Organisation.Uri' Error:Field validation for 'Uri' failed on the 'url' tag\"}]}"
+  },
+  "organisatie leeg object": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: error parsing request body: Key: 'Organisation.Uri' Error:Field validation for 'Uri' failed on the 'required' tag\",\"errors\":[{\"in\":\"body\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: error parsing request body: Key: 'Organisation.Uri' Error:Field validation for 'Uri' failed on the 'required' tag\"}]}"
+  },
+  "organisatie lege body": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"uri\":\"\",\"label\":\"Geonovum\"}"
+  },
+  "organisaties": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/organisations?page=1\u0026perPage=20\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/organisations?page=1\u0026perPage=20\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/organisations?page=1\u0026perPage=20\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "1"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"}]"
+  },
+  "organisaties perPage negatief": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: Key: 'ListParams.PerPage' Error:Field validation for 'PerPage' failed on the 'min' tag\",\"errors\":[{\"in\":\"query\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: Key: 'ListParams.PerPage' Error:Field validation for 'PerPage' failed on the 'min' tag\"}]}"
+  },
+  "panic": {
+    "status": 500,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "panic met origin": {
+    "status": 500,
+    "headers": {
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Expose-Headers": [
+        "Api-Version,Link,Total-Count,Total-Pages,Per-Page,Current-Page"
+      ],
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "panic skill.md": {
+    "status": 500,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "root": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "skill": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"s1\",\"name\":\"ls-api\",\"description\":\"API Design Rules \\u003c\\u0026\\u003e\",\"repoUrl\":\"https://github.com/org/standaarden\",\"path\":\"skills/ls-api/SKILL.md\",\"plugin\":{\"id\":\"p1\",\"name\":\"standaarden\",\"version\":\"1.0.0\"},\"marketplaces\":[{\"id\":\"\u003csourceID\u003e\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"}],\"source\":{\"id\":\"\u003csourceID\u003e\",\"type\":\"marketplace\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"},\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"createdAt\":\"\u003ctime\u003e\",\"lastCrawledAt\":\"\u003ctime\u003e\",\"ref\":\"abc\",\"frontmatter\":{\"description\":\"API Design Rules\",\"name\":\"ls-api\"},\"content\":\"---\\nname: ls-api\\n---\\nBody \\u003cb\\u003e\\u0026\\u003c/b\\u003e\\n\"}"
+  },
+  "skill id met spatie": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "skill onbekend": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "skill.md": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "text/markdown; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "---\nname: ls-api\n---\nBody \u003cb\u003e\u0026\u003c/b\u003e\n"
+  },
+  "skill.md onbekend": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "skills filters en zoekterm": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/skills?organisation=https%3A%2F%2Fidentifier.overheid.nl%2Ftooi%2Fid%2Foorg%2Foorg10103\u0026page=1\u0026perPage=20\u0026plugin=p1\u0026q=api\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/skills?organisation=https%3A%2F%2Fidentifier.overheid.nl%2Ftooi%2Fid%2Foorg%2Foorg10103\u0026page=1\u0026perPage=20\u0026plugin=p1\u0026q=api\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/skills?organisation=https%3A%2F%2Fidentifier.overheid.nl%2Ftooi%2Fid%2Foorg%2Foorg10103\u0026page=1\u0026perPage=20\u0026plugin=p1\u0026q=api\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "1"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"s1\",\"name\":\"ls-api\",\"description\":\"API Design Rules \\u003c\\u0026\\u003e\",\"repoUrl\":\"https://github.com/org/standaarden\",\"path\":\"skills/ls-api/SKILL.md\",\"plugin\":{\"id\":\"p1\",\"name\":\"standaarden\",\"version\":\"1.0.0\"},\"marketplaces\":[{\"id\":\"\u003csourceID\u003e\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"}],\"source\":{\"id\":\"\u003csourceID\u003e\",\"type\":\"marketplace\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"},\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"createdAt\":\"\u003ctime\u003e\",\"lastCrawledAt\":\"\u003ctime\u003e\"}]"
+  },
+  "skills herhaalde en lege filterwaarden": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=20\u0026plugin=p1\u0026plugin=\u0026plugin=onbekend\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=20\u0026plugin=p1\u0026plugin=\u0026plugin=onbekend\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=20\u0026plugin=p1\u0026plugin=\u0026plugin=onbekend\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "2"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"s1\",\"name\":\"ls-api\",\"description\":\"API Design Rules \\u003c\\u0026\\u003e\",\"repoUrl\":\"https://github.com/org/standaarden\",\"path\":\"skills/ls-api/SKILL.md\",\"plugin\":{\"id\":\"p1\",\"name\":\"standaarden\",\"version\":\"1.0.0\"},\"marketplaces\":[{\"id\":\"\u003csourceID\u003e\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"}],\"source\":{\"id\":\"\u003csourceID\u003e\",\"type\":\"marketplace\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"},\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"createdAt\":\"\u003ctime\u003e\",\"lastCrawledAt\":\"\u003ctime\u003e\"},{\"id\":\"s2\",\"name\":\"ls-dk\",\"description\":\"Digikoppeling\",\"repoUrl\":\"https://github.com/org/standaarden\",\"path\":\"skills/ls-dk/SKILL.md\",\"plugin\":{\"id\":\"p1\",\"name\":\"standaarden\",\"version\":\"1.0.0\"},\"marketplaces\":[{\"id\":\"\u003csourceID\u003e\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"}],\"source\":{\"id\":\"\u003csourceID\u003e\",\"type\":\"marketplace\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"},\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"createdAt\":\"\u003ctime\u003e\",\"lastCrawledAt\":\"\u003ctime\u003e\"}]"
+  },
+  "skills komma wordt niet gesplitst": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "0"
+      ],
+      "Total-Pages": [
+        "0"
+      ]
+    },
+    "body": "[]"
+  },
+  "skills lege page": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=20\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=20\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=20\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "2"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"s1\",\"name\":\"ls-api\",\"description\":\"API Design Rules \\u003c\\u0026\\u003e\",\"repoUrl\":\"https://github.com/org/standaarden\",\"path\":\"skills/ls-api/SKILL.md\",\"plugin\":{\"id\":\"p1\",\"name\":\"standaarden\",\"version\":\"1.0.0\"},\"marketplaces\":[{\"id\":\"\u003csourceID\u003e\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"}],\"source\":{\"id\":\"\u003csourceID\u003e\",\"type\":\"marketplace\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"},\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"createdAt\":\"\u003ctime\u003e\",\"lastCrawledAt\":\"\u003ctime\u003e\"},{\"id\":\"s2\",\"name\":\"ls-dk\",\"description\":\"Digikoppeling\",\"repoUrl\":\"https://github.com/org/standaarden\",\"path\":\"skills/ls-dk/SKILL.md\",\"plugin\":{\"id\":\"p1\",\"name\":\"standaarden\",\"version\":\"1.0.0\"},\"marketplaces\":[{\"id\":\"\u003csourceID\u003e\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"}],\"source\":{\"id\":\"\u003csourceID\u003e\",\"type\":\"marketplace\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"},\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"createdAt\":\"\u003ctime\u003e\",\"lastCrawledAt\":\"\u003ctime\u003e\"}]"
+  },
+  "skills lijst": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=20\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=20\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=20\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "2"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"s1\",\"name\":\"ls-api\",\"description\":\"API Design Rules \\u003c\\u0026\\u003e\",\"repoUrl\":\"https://github.com/org/standaarden\",\"path\":\"skills/ls-api/SKILL.md\",\"plugin\":{\"id\":\"p1\",\"name\":\"standaarden\",\"version\":\"1.0.0\"},\"marketplaces\":[{\"id\":\"\u003csourceID\u003e\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"}],\"source\":{\"id\":\"\u003csourceID\u003e\",\"type\":\"marketplace\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"},\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"createdAt\":\"\u003ctime\u003e\",\"lastCrawledAt\":\"\u003ctime\u003e\"},{\"id\":\"s2\",\"name\":\"ls-dk\",\"description\":\"Digikoppeling\",\"repoUrl\":\"https://github.com/org/standaarden\",\"path\":\"skills/ls-dk/SKILL.md\",\"plugin\":{\"id\":\"p1\",\"name\":\"standaarden\",\"version\":\"1.0.0\"},\"marketplaces\":[{\"id\":\"\u003csourceID\u003e\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"}],\"source\":{\"id\":\"\u003csourceID\u003e\",\"type\":\"marketplace\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"},\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"createdAt\":\"\u003ctime\u003e\",\"lastCrawledAt\":\"\u003ctime\u003e\"}]"
+  },
+  "skills onbekende parameter": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/skills?foo=bar\u0026page=1\u0026perPage=20\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/skills?foo=bar\u0026page=1\u0026perPage=20\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/skills?foo=bar\u0026page=1\u0026perPage=20\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "2"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"s1\",\"name\":\"ls-api\",\"description\":\"API Design Rules \\u003c\\u0026\\u003e\",\"repoUrl\":\"https://github.com/org/standaarden\",\"path\":\"skills/ls-api/SKILL.md\",\"plugin\":{\"id\":\"p1\",\"name\":\"standaarden\",\"version\":\"1.0.0\"},\"marketplaces\":[{\"id\":\"\u003csourceID\u003e\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"}],\"source\":{\"id\":\"\u003csourceID\u003e\",\"type\":\"marketplace\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"},\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"createdAt\":\"\u003ctime\u003e\",\"lastCrawledAt\":\"\u003ctime\u003e\"},{\"id\":\"s2\",\"name\":\"ls-dk\",\"description\":\"Digikoppeling\",\"repoUrl\":\"https://github.com/org/standaarden\",\"path\":\"skills/ls-dk/SKILL.md\",\"plugin\":{\"id\":\"p1\",\"name\":\"standaarden\",\"version\":\"1.0.0\"},\"marketplaces\":[{\"id\":\"\u003csourceID\u003e\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"}],\"source\":{\"id\":\"\u003csourceID\u003e\",\"type\":\"marketplace\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"},\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"createdAt\":\"\u003ctime\u003e\",\"lastCrawledAt\":\"\u003ctime\u003e\"}]"
+  },
+  "skills page 0 is default": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=20\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=20\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=20\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "2"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"s1\",\"name\":\"ls-api\",\"description\":\"API Design Rules \\u003c\\u0026\\u003e\",\"repoUrl\":\"https://github.com/org/standaarden\",\"path\":\"skills/ls-api/SKILL.md\",\"plugin\":{\"id\":\"p1\",\"name\":\"standaarden\",\"version\":\"1.0.0\"},\"marketplaces\":[{\"id\":\"\u003csourceID\u003e\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"}],\"source\":{\"id\":\"\u003csourceID\u003e\",\"type\":\"marketplace\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"},\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"createdAt\":\"\u003ctime\u003e\",\"lastCrawledAt\":\"\u003ctime\u003e\"},{\"id\":\"s2\",\"name\":\"ls-dk\",\"description\":\"Digikoppeling\",\"repoUrl\":\"https://github.com/org/standaarden\",\"path\":\"skills/ls-dk/SKILL.md\",\"plugin\":{\"id\":\"p1\",\"name\":\"standaarden\",\"version\":\"1.0.0\"},\"marketplaces\":[{\"id\":\"\u003csourceID\u003e\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"}],\"source\":{\"id\":\"\u003csourceID\u003e\",\"type\":\"marketplace\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"},\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"createdAt\":\"\u003ctime\u003e\",\"lastCrawledAt\":\"\u003ctime\u003e\"}]"
+  },
+  "skills page buiten bereik": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"expected 'page' to be of type int\",\"errors\":[{\"in\":\"query\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"expected 'page' to be of type int\"}]}"
+  },
+  "skills page dubbel": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error on field 'Page' of type 'ListSkillsParams': multiple values not supported\",\"errors\":[{\"in\":\"query\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error on field 'Page' of type 'ListSkillsParams': multiple values not supported\"}]}"
+  },
+  "skills page geen getal": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"expected 'page' to be of type int\",\"errors\":[{\"in\":\"query\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"expected 'page' to be of type int\"}]}"
+  },
+  "skills page met plusteken": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=20\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=20\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=20\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "2"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"s1\",\"name\":\"ls-api\",\"description\":\"API Design Rules \\u003c\\u0026\\u003e\",\"repoUrl\":\"https://github.com/org/standaarden\",\"path\":\"skills/ls-api/SKILL.md\",\"plugin\":{\"id\":\"p1\",\"name\":\"standaarden\",\"version\":\"1.0.0\"},\"marketplaces\":[{\"id\":\"\u003csourceID\u003e\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"}],\"source\":{\"id\":\"\u003csourceID\u003e\",\"type\":\"marketplace\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"},\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"createdAt\":\"\u003ctime\u003e\",\"lastCrawledAt\":\"\u003ctime\u003e\"},{\"id\":\"s2\",\"name\":\"ls-dk\",\"description\":\"Digikoppeling\",\"repoUrl\":\"https://github.com/org/standaarden\",\"path\":\"skills/ls-dk/SKILL.md\",\"plugin\":{\"id\":\"p1\",\"name\":\"standaarden\",\"version\":\"1.0.0\"},\"marketplaces\":[{\"id\":\"\u003csourceID\u003e\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"}],\"source\":{\"id\":\"\u003csourceID\u003e\",\"type\":\"marketplace\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"},\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"createdAt\":\"\u003ctime\u003e\",\"lastCrawledAt\":\"\u003ctime\u003e\"}]"
+  },
+  "skills page negatief en perPage te groot": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: Key: 'ListSkillsParams.Page' Error:Field validation for 'Page' failed on the 'min' tag\\nKey: 'ListSkillsParams.PerPage' Error:Field validation for 'PerPage' failed on the 'max' tag\",\"errors\":[{\"in\":\"query\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: Key: 'ListSkillsParams.Page' Error:Field validation for 'Page' failed on the 'min' tag\\nKey: 'ListSkillsParams.PerPage' Error:Field validation for 'PerPage' failed on the 'max' tag\"}]}"
+  },
+  "skills pagina 2": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "2"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=1\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=1\u003e; rel=\"prev\", \u003chttp://\u003chost\u003e/v1/skills?page=2\u0026perPage=1\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/skills?page=2\u0026perPage=1\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "1"
+      ],
+      "Total-Count": [
+        "2"
+      ],
+      "Total-Pages": [
+        "2"
+      ]
+    },
+    "body": "[{\"id\":\"s2\",\"name\":\"ls-dk\",\"description\":\"Digikoppeling\",\"repoUrl\":\"https://github.com/org/standaarden\",\"path\":\"skills/ls-dk/SKILL.md\",\"plugin\":{\"id\":\"p1\",\"name\":\"standaarden\",\"version\":\"1.0.0\"},\"marketplaces\":[{\"id\":\"\u003csourceID\u003e\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"}],\"source\":{\"id\":\"\u003csourceID\u003e\",\"type\":\"marketplace\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"},\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"createdAt\":\"\u003ctime\u003e\",\"lastCrawledAt\":\"\u003ctime\u003e\"}]"
+  },
+  "skills pagina voorbij einde": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "9"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=1\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/skills?page=8\u0026perPage=1\u003e; rel=\"prev\", \u003chttp://\u003chost\u003e/v1/skills?page=9\u0026perPage=1\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/skills?page=2\u0026perPage=1\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "1"
+      ],
+      "Total-Count": [
+        "2"
+      ],
+      "Total-Pages": [
+        "2"
+      ]
+    },
+    "body": "[]"
+  },
+  "skills paginering": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=1\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=1\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/skills?page=2\u0026perPage=1\u003e; rel=\"next\", \u003chttp://\u003chost\u003e/v1/skills?page=2\u0026perPage=1\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "1"
+      ],
+      "Total-Count": [
+        "2"
+      ],
+      "Total-Pages": [
+        "2"
+      ]
+    },
+    "body": "[{\"id\":\"s1\",\"name\":\"ls-api\",\"description\":\"API Design Rules \\u003c\\u0026\\u003e\",\"repoUrl\":\"https://github.com/org/standaarden\",\"path\":\"skills/ls-api/SKILL.md\",\"plugin\":{\"id\":\"p1\",\"name\":\"standaarden\",\"version\":\"1.0.0\"},\"marketplaces\":[{\"id\":\"\u003csourceID\u003e\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"}],\"source\":{\"id\":\"\u003csourceID\u003e\",\"type\":\"marketplace\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"},\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"createdAt\":\"\u003ctime\u003e\",\"lastCrawledAt\":\"\u003ctime\u003e\"}]"
+  },
+  "skills perPage 0 is default": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=20\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=20\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=20\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "2"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"s1\",\"name\":\"ls-api\",\"description\":\"API Design Rules \\u003c\\u0026\\u003e\",\"repoUrl\":\"https://github.com/org/standaarden\",\"path\":\"skills/ls-api/SKILL.md\",\"plugin\":{\"id\":\"p1\",\"name\":\"standaarden\",\"version\":\"1.0.0\"},\"marketplaces\":[{\"id\":\"\u003csourceID\u003e\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"}],\"source\":{\"id\":\"\u003csourceID\u003e\",\"type\":\"marketplace\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"},\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"createdAt\":\"\u003ctime\u003e\",\"lastCrawledAt\":\"\u003ctime\u003e\"},{\"id\":\"s2\",\"name\":\"ls-dk\",\"description\":\"Digikoppeling\",\"repoUrl\":\"https://github.com/org/standaarden\",\"path\":\"skills/ls-dk/SKILL.md\",\"plugin\":{\"id\":\"p1\",\"name\":\"standaarden\",\"version\":\"1.0.0\"},\"marketplaces\":[{\"id\":\"\u003csourceID\u003e\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"}],\"source\":{\"id\":\"\u003csourceID\u003e\",\"type\":\"marketplace\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"},\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"createdAt\":\"\u003ctime\u003e\",\"lastCrawledAt\":\"\u003ctime\u003e\"}]"
+  },
+  "skills perPage 101": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: Key: 'ListSkillsParams.PerPage' Error:Field validation for 'PerPage' failed on the 'max' tag\",\"errors\":[{\"in\":\"query\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: Key: 'ListSkillsParams.PerPage' Error:Field validation for 'PerPage' failed on the 'max' tag\"}]}"
+  },
+  "skills perPage geen getal": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"expected 'perPage' to be of type int\",\"errors\":[{\"in\":\"query\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"expected 'perPage' to be of type int\"}]}"
+  },
+  "skills perPage negatief": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: Key: 'ListSkillsParams.PerPage' Error:Field validation for 'PerPage' failed on the 'min' tag\",\"errors\":[{\"in\":\"query\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: Key: 'ListSkillsParams.PerPage' Error:Field validation for 'PerPage' failed on the 'min' tag\"}]}"
+  },
+  "skills perPage te groot": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: Key: 'ListSkillsParams.PerPage' Error:Field validation for 'PerPage' failed on the 'max' tag\",\"errors\":[{\"in\":\"query\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: Key: 'ListSkillsParams.PerPage' Error:Field validation for 'PerPage' failed on the 'max' tag\"}]}"
+  },
+  "skills q dubbel": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error on field 'Query' of type 'SkillFiltersParams': multiple values not supported\",\"errors\":[{\"in\":\"query\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error on field 'Query' of type 'SkillFiltersParams': multiple values not supported\"}]}"
+  },
+  "skills source filter": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=20\u0026source=\u003csourceID\u003e\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=20\u0026source=\u003csourceID\u003e\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/skills?page=1\u0026perPage=20\u0026source=\u003csourceID\u003e\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "2"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"s1\",\"name\":\"ls-api\",\"description\":\"API Design Rules \\u003c\\u0026\\u003e\",\"repoUrl\":\"https://github.com/org/standaarden\",\"path\":\"skills/ls-api/SKILL.md\",\"plugin\":{\"id\":\"p1\",\"name\":\"standaarden\",\"version\":\"1.0.0\"},\"marketplaces\":[{\"id\":\"\u003csourceID\u003e\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"}],\"source\":{\"id\":\"\u003csourceID\u003e\",\"type\":\"marketplace\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"},\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"createdAt\":\"\u003ctime\u003e\",\"lastCrawledAt\":\"\u003ctime\u003e\"},{\"id\":\"s2\",\"name\":\"ls-dk\",\"description\":\"Digikoppeling\",\"repoUrl\":\"https://github.com/org/standaarden\",\"path\":\"skills/ls-dk/SKILL.md\",\"plugin\":{\"id\":\"p1\",\"name\":\"standaarden\",\"version\":\"1.0.0\"},\"marketplaces\":[{\"id\":\"\u003csourceID\u003e\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"}],\"source\":{\"id\":\"\u003csourceID\u003e\",\"type\":\"marketplace\",\"name\":\"overheid-plugins\",\"url\":\"https://github.com/org/market\"},\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"createdAt\":\"\u003ctime\u003e\",\"lastCrawledAt\":\"\u003ctime\u003e\"}]"
+  },
+  "source": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"\u003csourceID\u003e\",\"type\":\"marketplace\",\"url\":\"https://github.com/org/market\",\"name\":\"overheid-plugins\",\"description\":\"Plugins van de overheid\",\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"lastHarvestedAt\":\"\u003ctime\u003e\",\"createdAt\":\"\u003ctime\u003e\"}"
+  },
+  "source aanmaken": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"\u003cuuid\u003e\",\"type\":\"plugin\",\"url\":\"https://github.com/org/repo/tree/main/plugins/geo\",\"name\":\"org/repo/plugins/geo\",\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"createdAt\":\"\u003ctime\u003e\"}"
+  },
+  "source aanmaken met onbekende velden": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"\u003cuuid\u003e\",\"type\":\"skill\",\"url\":\"https://github.com/org/extra\",\"name\":\"org/extra\",\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"createdAt\":\"\u003ctime\u003e\"}"
+  },
+  "source aanmaken zonder content-type": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"\u003cuuid\u003e\",\"type\":\"skill\",\"url\":\"https://github.com/org/losse-skill\",\"name\":\"org/losse-skill\",\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"createdAt\":\"\u003ctime\u003e\"}"
+  },
+  "source body te groot": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: error parsing request body: http: request body too large\",\"errors\":[{\"in\":\"body\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: error parsing request body: http: request body too large\"}]}"
+  },
+  "source dubbel": {
+    "status": 409,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Source already exists\",\"status\":409,\"detail\":\"source already exists\",\"errors\":[{\"in\":\"body\",\"location\":\"#/url\",\"code\":\"conflict\",\"detail\":\"source already exists\"}]}"
+  },
+  "source gitlab": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Invalid input\",\"status\":400,\"detail\":\"alleen github.com wordt ondersteund, niet \\\"gitlab.com\\\"\",\"errors\":[{\"in\":\"body\",\"location\":\"#/url\",\"code\":\"invalid\",\"detail\":\"alleen github.com wordt ondersteund, niet \\\"gitlab.com\\\"\"}]}"
+  },
+  "source json array": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: error parsing request body: json: cannot unmarshal array into Go value of type models.SourceInput\",\"errors\":[{\"in\":\"body\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: error parsing request body: json: cannot unmarshal array into Go value of type models.SourceInput\"}]}"
+  },
+  "source leeg object": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: error parsing request body: Key: 'SourceInput.Type' Error:Field validation for 'Type' failed on the 'required' tag\\nKey: 'SourceInput.Url' Error:Field validation for 'Url' failed on the 'required' tag\\nKey: 'SourceInput.OrganisationUri' Error:Field validation for 'OrganisationUri' failed on the 'required' tag\",\"errors\":[{\"in\":\"body\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: error parsing request body: Key: 'SourceInput.Type' Error:Field validation for 'Type' failed on the 'required' tag\\nKey: 'SourceInput.Url' Error:Field validation for 'Url' failed on the 'required' tag\\nKey: 'SourceInput.OrganisationUri' Error:Field validation for 'OrganisationUri' failed on the 'required' tag\"}]}"
+  },
+  "source lege body": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Invalid input\",\"status\":400,\"detail\":\"lege repository\",\"errors\":[{\"in\":\"body\",\"location\":\"#/url\",\"code\":\"invalid\",\"detail\":\"lege repository\"}]}"
+  },
+  "source onbekend": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "source onbekend type": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: error parsing request body: Key: 'SourceInput.Type' Error:Field validation for 'Type' failed on the 'oneof' tag\",\"errors\":[{\"in\":\"body\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: error parsing request body: Key: 'SourceInput.Type' Error:Field validation for 'Type' failed on the 'oneof' tag\"}]}"
+  },
+  "source ongeldige json": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: error parsing request body: unexpected EOF\",\"errors\":[{\"in\":\"body\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: error parsing request body: unexpected EOF\"}]}"
+  },
+  "source url geen url": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: error parsing request body: Key: 'SourceInput.Url' Error:Field validation for 'Url' failed on the 'url' tag\\nKey: 'SourceInput.OrganisationUri' Error:Field validation for 'OrganisationUri' failed on the 'url' tag\",\"errors\":[{\"in\":\"body\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: error parsing request body: Key: 'SourceInput.Url' Error:Field validation for 'Url' failed on the 'url' tag\\nKey: 'SourceInput.OrganisationUri' Error:Field validation for 'OrganisationUri' failed on the 'url' tag\"}]}"
+  },
+  "source url zonder host": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: error parsing request body: Key: 'SourceInput.Url' Error:Field validation for 'Url' failed on the 'url' tag\",\"errors\":[{\"in\":\"body\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: error parsing request body: Key: 'SourceInput.Url' Error:Field validation for 'Url' failed on the 'url' tag\"}]}"
+  },
+  "source verkeerd json-type": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: error parsing request body: json: cannot unmarshal number into Go struct field SourceInput.type of type models.SourceType\",\"errors\":[{\"in\":\"body\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: error parsing request body: json: cannot unmarshal number into Go struct field SourceInput.type of type models.SourceType\"}]}"
+  },
+  "sources lijst": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/sources?page=1\u0026perPage=20\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/sources?page=1\u0026perPage=20\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/sources?page=1\u0026perPage=20\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "1"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"\u003csourceID\u003e\",\"type\":\"marketplace\",\"url\":\"https://github.com/org/market\",\"name\":\"overheid-plugins\",\"description\":\"Plugins van de overheid\",\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"lastHarvestedAt\":\"\u003ctime\u003e\",\"createdAt\":\"\u003ctime\u003e\"}]"
+  },
+  "sources page geen getal": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"expected 'page' to be of type int\",\"errors\":[{\"in\":\"query\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"expected 'page' to be of type int\"}]}"
+  },
+  "sources paginering": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/sources?page=1\u0026perPage=1\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/sources?page=1\u0026perPage=1\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/sources?page=1\u0026perPage=1\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "1"
+      ],
+      "Total-Count": [
+        "1"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"\u003csourceID\u003e\",\"type\":\"marketplace\",\"url\":\"https://github.com/org/market\",\"name\":\"overheid-plugins\",\"description\":\"Plugins van de overheid\",\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"lastHarvestedAt\":\"\u003ctime\u003e\",\"createdAt\":\"\u003ctime\u003e\"}]"
+  },
+  "sources perPage te groot": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: Key: 'ListParams.PerPage' Error:Field validation for 'PerPage' failed on the 'max' tag\",\"errors\":[{\"in\":\"query\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: Key: 'ListParams.PerPage' Error:Field validation for 'PerPage' failed on the 'max' tag\"}]}"
+  },
+  "v1": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "0.1.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  }
+}
