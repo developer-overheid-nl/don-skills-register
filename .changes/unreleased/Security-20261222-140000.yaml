@@ -1,0 +1,3 @@
+kind: Security
+body: 'Dependencies bijgewerkt: Go 1.27.5 (ook in het Docker-image), `don-register-common` van v0.4.0 naar de versie met het `env`-pakket en `golang.org/x/net` naar v0.64.0 (lost GO-2026-7051 op). `godotenv` is vervangen door `env.Load` uit common. De testlibraries `libopenapi` (v0.45.3) en `libopenapi-validator` (v0.17.1) zijn bijgewerkt. Door de nieuwe common staat `options` van een filtergroep zonder opties nu als `[]` in de response van `/skills/filters` in plaats van weg te vallen; dat past binnen de OAS.'
+time: 2026-12-22T14:00:00.000000+01:00
