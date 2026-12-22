@@ -1,6 +1,6 @@
 package problem
 
-import commonproblem "github.com/developer-overheid-nl/don-register-common/problem"
+import commonproblem "github.com/developer-overheid-nl/don-register-common/v2/problem"
 
 type InvalidParam = commonproblem.InvalidParam
 type ErrorDetail = commonproblem.ErrorDetail

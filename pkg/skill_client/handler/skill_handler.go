@@ -1,11 +1,11 @@
 package handler
 
 import (
-	"encoding/json"
 	"errors"
 	"net/http"
 
-	commonpagination "github.com/developer-overheid-nl/don-register-common/pagination"
+	"github.com/developer-overheid-nl/don-register-common/v2/httpserver"
+	commonpagination "github.com/developer-overheid-nl/don-register-common/v2/pagination"
 	"github.com/developer-overheid-nl/don-skills-register/pkg/skill_client/helpers/problem"
 	"github.com/developer-overheid-nl/don-skills-register/pkg/skill_client/models"
 	"github.com/developer-overheid-nl/don-skills-register/pkg/skill_client/services"
@@ -49,10 +49,7 @@ func (c *SkillController) RetrieveSkillContent(w http.ResponseWriter, r *http.Re
 		if !errors.As(err, &p) {
 			p = problem.NewInternalServerError("Internal server error")
 		}
-		body, _ := json.Marshal(p)
-		w.Header().Set("Content-Type", "application/problem+json")
-		w.WriteHeader(p.Status)
-		_, _ = w.Write(body)
+		httpserver.WriteProblem(w, p)
 		return
 	}
 	w.Header().Set("Content-Type", "text/markdown; charset=utf-8")

@@ -7,7 +7,7 @@ import (
 	"net/url"
 	"os"
 
-	"github.com/developer-overheid-nl/don-register-common/env"
+	"github.com/developer-overheid-nl/don-register-common/v2/env"
 
 	api "github.com/developer-overheid-nl/don-skills-register/pkg/skill_client"
 	"github.com/developer-overheid-nl/don-skills-register/pkg/skill_client/database"

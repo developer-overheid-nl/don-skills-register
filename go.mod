@@ -3,7 +3,7 @@ module github.com/developer-overheid-nl/don-skills-register
 go 1.27.5
 
 require (
-	github.com/developer-overheid-nl/don-register-common v0.5.2-0.20261222125957-c5fb5d784d4c
+	github.com/developer-overheid-nl/don-register-common/v2 v2.0.0-20261222200822-c62a6cadd89e
 	github.com/google/uuid v1.6.0
 	github.com/pb33f/libopenapi v0.45.3
 	github.com/pb33f/libopenapi-validator v0.17.1

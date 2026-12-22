@@ -12,8 +12,8 @@ package models
 import (
 	"time"
 
-	commonfilters "github.com/developer-overheid-nl/don-register-common/filters"
-	commonpagination "github.com/developer-overheid-nl/don-register-common/pagination"
+	commonfilters "github.com/developer-overheid-nl/don-register-common/v2/filters"
+	commonpagination "github.com/developer-overheid-nl/don-register-common/v2/pagination"
 )
 
 // SourceType bepaalt hoe een bron geharvest wordt.

@@ -11,9 +11,9 @@ import (
 	"sync"
 	"time"
 
-	commonfilters "github.com/developer-overheid-nl/don-register-common/filters"
-	commonhttpclient "github.com/developer-overheid-nl/don-register-common/httpclient"
-	commontypesense "github.com/developer-overheid-nl/don-register-common/typesense"
+	commonfilters "github.com/developer-overheid-nl/don-register-common/v2/filters"
+	commonhttpclient "github.com/developer-overheid-nl/don-register-common/v2/httpclient"
+	commontypesense "github.com/developer-overheid-nl/don-register-common/v2/typesense"
 	"github.com/developer-overheid-nl/don-skills-register/pkg/skill_client/harvester"
 	"github.com/developer-overheid-nl/don-skills-register/pkg/skill_client/helpers/problem"
 	"github.com/developer-overheid-nl/don-skills-register/pkg/skill_client/models"

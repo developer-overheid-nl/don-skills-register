@@ -8,8 +8,8 @@ github.com/buger/jsonparser v1.6.1 h1:I0phFv0PlbLHnM7TZAVjZ2MJ2/eWRTDyuO7GLR98IE
 github.com/buger/jsonparser v1.6.1/go.mod h1:6RYKKt7H4d4+iWqouImQ9R2FZql3VbhNgx27UK13J/0=
 github.com/davecgh/go-spew v1.1.0/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
-github.com/developer-overheid-nl/don-register-common v0.5.2-0.20261222125957-c5fb5d784d4c h1:ier6VPtGDkwvQu2Ek9MEurymEW2ipF2jz/gcBESzyPA=
-github.com/developer-overheid-nl/don-register-common v0.5.2-0.20261222125957-c5fb5d784d4c/go.mod h1:B4fQFkiIaPNR1Wuj/jsEon87/+YprPRHmxhBf01Dl+k=
+github.com/developer-overheid-nl/don-register-common/v2 v2.0.0-20261222200822-c62a6cadd89e h1:8rKMUgR+zqIXX7K+F9mOIWsar9/G4NR0/RLLfbBidFU=
+github.com/developer-overheid-nl/don-register-common/v2 v2.0.0-20261222200822-c62a6cadd89e/go.mod h1:P2ThAU6r85SBjSOm5HX5SE9gbrKtgATyJ2AfwvObSSw=
 github.com/dlclark/regexp2 v1.11.0 h1:G/nrcoOa7ZXlpoa/91N3X7mM3r8eIlMBBJZvsz/mxKI=
 github.com/dlclark/regexp2 v1.11.0/go.mod h1:DHkYz0B9wPfa6wondMfaivmHpzrQ3v9q8cnmRbL6yW8=
 github.com/dlclark/regexp2/v2 v2.14.0 h1:aNc0ATkJdvROJjOLZmGUZMQQVgP9sMvdnlRdMICP2Ug=

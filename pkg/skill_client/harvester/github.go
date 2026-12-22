@@ -16,7 +16,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/developer-overheid-nl/don-register-common/env"
+	"github.com/developer-overheid-nl/don-register-common/v2/env"
 )
 
 const (
