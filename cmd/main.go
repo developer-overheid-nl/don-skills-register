@@ -7,7 +7,7 @@ import (
 	"net/url"
 	"os"
 
-	"github.com/joho/godotenv"
+	"github.com/developer-overheid-nl/don-register-common/env"
 
 	api "github.com/developer-overheid-nl/don-skills-register/pkg/skill_client"
 	"github.com/developer-overheid-nl/don-skills-register/pkg/skill_client/database"
@@ -20,7 +20,7 @@ import (
 )
 
 func main() {
-	if err := godotenv.Load(); err != nil && !os.IsNotExist(err) {
+	if err := env.Load(); err != nil {
 		log.Fatal("Error loading .env file ", err)
 	}
 

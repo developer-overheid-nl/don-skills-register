@@ -11,11 +11,12 @@ import (
 	"io"
 	"net/http"
 	"net/url"
-	"os"
 	"strconv"
 	"strings"
 	"sync"
 	"time"
+
+	"github.com/developer-overheid-nl/don-register-common/env"
 )
 
 const (
@@ -94,8 +95,8 @@ type repoArchive struct {
 
 func NewGitHubClientFromEnv() *GitHubClient {
 	return &GitHubClient{
-		GitHubBase:   envOr("GITHUB_BASE", defaultGitHubBase),
-		CodeloadBase: envOr("GITHUB_CODELOAD_BASE", defaultCodeloadBase),
+		GitHubBase:   env.String("GITHUB_BASE", defaultGitHubBase),
+		CodeloadBase: env.String("GITHUB_CODELOAD_BASE", defaultCodeloadBase),
 		HTTP:         &http.Client{Timeout: 2 * time.Minute},
 	}
 }
@@ -331,11 +332,4 @@ func base(v, fallback string) string {
 		return fallback
 	}
 	return strings.TrimRight(v, "/")
-}
-
-func envOr(key, fallback string) string {
-	if v := strings.TrimSpace(os.Getenv(key)); v != "" {
-		return v
-	}
-	return fallback
 }

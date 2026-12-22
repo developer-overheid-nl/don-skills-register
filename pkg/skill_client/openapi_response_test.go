@@ -74,7 +74,7 @@ func TestResponsesMatchOpenAPI(t *testing.T) {
 			for _, e := range verrs {
 				t.Errorf("%s: %s", e.Message, e.Reason)
 				for _, se := range e.SchemaValidationErrors {
-					t.Errorf("  %s: %s", se.Location, se.Reason)
+					t.Errorf("  %s: %s", se.FieldPath, se.Reason)
 				}
 			}
 			require.True(t, ok)
