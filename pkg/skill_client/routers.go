@@ -1,106 +1,53 @@
 package skill_client
 
 import (
-	commonrouter "github.com/developer-overheid-nl/don-register-common/router"
+	"net/http"
+
 	"github.com/developer-overheid-nl/don-skills-register/pkg/skill_client/handler"
-	"github.com/loopfz/gadgeto/tonic"
-	"github.com/wI2L/fizz"
-	"github.com/wI2L/fizz/openapi"
 )
 
-var apiVersionHeader = fizz.Header("API-Version", "De API-versie van de response", "")
+// openAPIPath is het pad van de OAS: api/openapi.json is het contract
+// (design-first) en wordt ongewijzigd geserveerd.
+const openAPIPath = "./api/openapi.json"
 
-func security(scopes ...string) fizz.OperationOption {
-	req := &openapi.SecurityRequirement{"clientCredentials": scopes}
-	return fizz.Security(req)
-}
-
-func publicSecurity(scopes ...string) fizz.OperationOption {
-	req := &openapi.SecurityRequirement{"apiKey": {}, "clientCredentials": scopes}
-	return fizz.Security(req)
-}
-
-func NewRouter(apiVersion string, controller *handler.SkillController) *fizz.Fizz {
-	g := commonrouter.NewEngine(apiVersion, commonrouter.CORSOptions{
-		AllowHeaders:  []string{"Origin", "Content-Length", "Content-Type", "Authorization", "API-Version", "X-Api-Key"},
-		ExposeHeaders: []string{"API-Version", "Link", "Total-Count", "Total-Pages", "Per-Page", "Current-Page"},
+// NewRouter bouwt de HTTP API. Paden, methodes, statuscodes en headers staan
+// in api/openapi.json; TestContract en TestResponsesMatchOpenAPI bewaken dat
+// de implementatie daaraan voldoet.
+func NewRouter(apiVersion string, controller *handler.SkillController) *Router {
+	rt := newRouter(apiVersion, corsConfig{
+		allowHeaders:  []string{"Origin", "Content-Length", "Content-Type", "Authorization", "API-Version", "X-Api-Key"},
+		exposeHeaders: []string{"API-Version", "Link", "Total-Count", "Total-Pages", "Per-Page", "Current-Page"},
 	})
-	commonrouter.InstallProblemHandlers(g, apiVersion)
-	f := fizz.NewFromEngine(g)
-
-	root := f.Group("/v1", "Skills v1", "Skills Register V1 routes")
 
 	// Skills
-	root.GET("/skills", []fizz.OperationOption{
-		fizz.ID("listSkills"),
-		fizz.Summary("List skills"),
-		fizz.Description("Geeft een lijst met AI skills uit alle geharvestte bronnen. Ondersteunt dezelfde filters als het filterendpoint en de zoekterm q."),
-		publicSecurity("skills:read"),
-		apiVersionHeader,
-	}, tonic.Handler(controller.ListSkills, 200))
-
-	root.GET("/skills/filters", []fizz.OperationOption{
-		fizz.ID("listSkillFilters"),
-		fizz.Summary("Filter opties ophalen"),
-		fizz.Description("Geeft alle beschikbare filteropties terug met counts, berekend op basis van de actieve filters en de zoekterm q."),
-		publicSecurity("skills:read"),
-		apiVersionHeader,
-	}, tonic.Handler(controller.ListSkillFilters, 200))
-
-	root.GET("/skills/:id", []fizz.OperationOption{
-		fizz.ID("getSkillById"),
-		fizz.Summary("Get skill by id"),
-		fizz.Description("Geeft één skill terug, inclusief frontmatter en de inhoud van SKILL.md."),
-		publicSecurity("skills:read"),
-		apiVersionHeader,
-	}, tonic.Handler(controller.RetrieveSkill, 200))
-
-	// Ruwe SKILL.md; op de engine zodat de handler het content type bepaalt.
-	g.GET("/v1/skills/:id/skill.md", controller.RetrieveSkillContent)
+	rt.handle(http.MethodGet, "/v1/skills",
+		endpoint(http.StatusOK, fromRequest(bindListSkillsParams), controller.ListSkills))
+	rt.handle(http.MethodGet, "/v1/skills/filters",
+		endpoint(http.StatusOK, fromRequest(bindSkillFiltersParams), controller.ListSkillFilters))
+	rt.handle(http.MethodGet, "/v1/skills/{id}",
+		endpoint(http.StatusOK, fromRequest(bindIdParams), controller.RetrieveSkill))
+	rt.handle(http.MethodGet, "/v1/skills/{id}/skill.md",
+		http.HandlerFunc(controller.RetrieveSkillContent))
 
 	// Sources
-	root.GET("/sources", []fizz.OperationOption{
-		fizz.ID("listSources"),
-		fizz.Summary("List sources"),
-		fizz.Description("Geeft alle geregistreerde bronnen (marketplaces, plugins en losse skills) met de status van de laatste harvest."),
-		publicSecurity("sources:read"),
-		apiVersionHeader,
-	}, tonic.Handler(controller.ListSources, 200))
-
-	root.GET("/sources/:id", []fizz.OperationOption{
-		fizz.ID("getSourceById"),
-		fizz.Summary("Get source by id"),
-		fizz.Description("Geeft één bron terug."),
-		publicSecurity("sources:read"),
-		apiVersionHeader,
-	}, tonic.Handler(controller.RetrieveSource, 200))
-
-	root.POST("/sources", []fizz.OperationOption{
-		fizz.ID("createSource"),
-		fizz.Summary("Create source"),
-		fizz.Description("Registreer een marketplace, plugin of losse skill, gekoppeld aan een organisatie. De harvest-job haalt de skills op."),
-		security("sources:write"),
-		apiVersionHeader,
-	}, tonic.Handler(controller.CreateSource, 201))
+	rt.handle(http.MethodGet, "/v1/sources",
+		endpoint(http.StatusOK, fromRequest(bindListParams), controller.ListSources))
+	rt.handle(http.MethodGet, "/v1/sources/{id}",
+		endpoint(http.StatusOK, fromRequest(bindIdParams), controller.RetrieveSource))
+	rt.handle(http.MethodPost, "/v1/sources",
+		endpoint(http.StatusCreated, bindSourceInput, controller.CreateSource))
 
 	// Organisations
-	root.GET("/organisations", []fizz.OperationOption{
-		fizz.ID("listOrganisations"),
-		fizz.Summary("Alle organisaties ophalen"),
-		fizz.Description("Alle organisaties ophalen"),
-		publicSecurity("organisations:read"),
-		apiVersionHeader,
-	}, tonic.Handler(controller.ListOrganisations, 200))
+	rt.handle(http.MethodGet, "/v1/organisations",
+		endpoint(http.StatusOK, fromRequest(bindListParams), controller.ListOrganisations))
+	rt.handle(http.MethodPost, "/v1/organisations",
+		endpoint(http.StatusCreated, bindOrganisation, controller.CreateOrganisation))
 
-	root.POST("/organisations", []fizz.OperationOption{
-		fizz.ID("createOrganisation"),
-		fizz.Summary("Organisatie aanmaken"),
-		fizz.Description("Maak een nieuwe organisatie aan."),
-		security("organisations:write"),
-		apiVersionHeader,
-	}, tonic.Handler(controller.CreateOrganisation, 201))
+	// OAS, ook voor HEAD.
+	rt.handle(http.MethodGet, "/v1/openapi.json", http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		http.ServeFile(w, r, openAPIPath)
+	}))
+	rt.allowHead("/v1/openapi.json")
 
-	g.StaticFile("/v1/openapi.json", "./api/openapi.json")
-
-	return f
+	return rt
 }

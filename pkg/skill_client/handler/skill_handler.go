@@ -1,6 +1,7 @@
 package handler
 
 import (
+	"encoding/json"
 	"errors"
 	"net/http"
 
@@ -8,7 +9,6 @@ import (
 	"github.com/developer-overheid-nl/don-skills-register/pkg/skill_client/helpers/problem"
 	"github.com/developer-overheid-nl/don-skills-register/pkg/skill_client/models"
 	"github.com/developer-overheid-nl/don-skills-register/pkg/skill_client/services"
-	"github.com/gin-gonic/gin"
 )
 
 type SkillController struct {
@@ -20,77 +20,81 @@ func NewSkillController(s *services.SkillService) *SkillController {
 }
 
 // ListSkills handles GET /skills
-func (c *SkillController) ListSkills(ctx *gin.Context, p *models.ListSkillsParams) ([]models.SkillSummary, error) {
+func (c *SkillController) ListSkills(w http.ResponseWriter, r *http.Request, p *models.ListSkillsParams) ([]models.SkillSummary, error) {
 	p.Page, p.PerPage = normalizePagination(p.Page, p.PerPage)
-	skills, pagination, err := c.Service.ListSkills(ctx.Request.Context(), p)
+	skills, pagination, err := c.Service.ListSkills(r.Context(), p)
 	if err != nil {
 		return nil, err
 	}
-	commonpagination.SetHeaders(ctx.Request, ctx.Header, pagination)
+	commonpagination.SetHeaders(r, w.Header().Set, pagination)
 	return skills, nil
 }
 
 // ListSkillFilters handles GET /skills/filters
-func (c *SkillController) ListSkillFilters(ctx *gin.Context, p *models.SkillFiltersParams) ([]models.FilterGroup, error) {
-	return c.Service.GetSkillFilters(ctx.Request.Context(), p)
+func (c *SkillController) ListSkillFilters(_ http.ResponseWriter, r *http.Request, p *models.SkillFiltersParams) ([]models.FilterGroup, error) {
+	return c.Service.GetSkillFilters(r.Context(), p)
 }
 
-// RetrieveSkill handles GET /skills/:id
-func (c *SkillController) RetrieveSkill(ctx *gin.Context, p *models.IdParams) (*models.SkillDetail, error) {
-	return c.Service.RetrieveSkill(ctx.Request.Context(), p.Id)
+// RetrieveSkill handles GET /skills/{id}
+func (c *SkillController) RetrieveSkill(_ http.ResponseWriter, r *http.Request, p *models.IdParams) (*models.SkillDetail, error) {
+	return c.Service.RetrieveSkill(r.Context(), p.Id)
 }
 
-// RetrieveSkillContent handles GET /skills/:id/skill.md en geeft de ruwe
-// markdown terug. Geregistreerd zonder tonic zodat het content type klopt.
-func (c *SkillController) RetrieveSkillContent(ctx *gin.Context) {
-	content, err := c.Service.RetrieveSkillContent(ctx.Request.Context(), ctx.Param("id"))
+// RetrieveSkillContent handles GET /skills/{id}/skill.md en geeft de ruwe
+// markdown terug.
+func (c *SkillController) RetrieveSkillContent(w http.ResponseWriter, r *http.Request) {
+	content, err := c.Service.RetrieveSkillContent(r.Context(), r.PathValue("id"))
 	if err != nil {
 		var p problem.ProblemJSON
 		if !errors.As(err, &p) {
 			p = problem.NewInternalServerError("Internal server error")
 		}
-		ctx.Header("Content-Type", "application/problem+json")
-		ctx.JSON(p.Status, p)
+		body, _ := json.Marshal(p)
+		w.Header().Set("Content-Type", "application/problem+json")
+		w.WriteHeader(p.Status)
+		_, _ = w.Write(body)
 		return
 	}
-	ctx.Data(http.StatusOK, "text/markdown; charset=utf-8", []byte(content))
+	w.Header().Set("Content-Type", "text/markdown; charset=utf-8")
+	w.WriteHeader(http.StatusOK)
+	_, _ = w.Write([]byte(content))
 }
 
 // ListSources handles GET /sources
-func (c *SkillController) ListSources(ctx *gin.Context, p *models.ListParams) ([]models.Source, error) {
+func (c *SkillController) ListSources(w http.ResponseWriter, r *http.Request, p *models.ListParams) ([]models.Source, error) {
 	p.Page, p.PerPage = normalizePagination(p.Page, p.PerPage)
-	sources, pagination, err := c.Service.ListSources(ctx.Request.Context(), p)
+	sources, pagination, err := c.Service.ListSources(r.Context(), p)
 	if err != nil {
 		return nil, err
 	}
-	commonpagination.SetHeaders(ctx.Request, ctx.Header, pagination)
+	commonpagination.SetHeaders(r, w.Header().Set, pagination)
 	return sources, nil
 }
 
-// RetrieveSource handles GET /sources/:id
-func (c *SkillController) RetrieveSource(ctx *gin.Context, p *models.IdParams) (*models.Source, error) {
-	return c.Service.RetrieveSource(ctx.Request.Context(), p.Id)
+// RetrieveSource handles GET /sources/{id}
+func (c *SkillController) RetrieveSource(_ http.ResponseWriter, r *http.Request, p *models.IdParams) (*models.Source, error) {
+	return c.Service.RetrieveSource(r.Context(), p.Id)
 }
 
 // CreateSource handles POST /sources
-func (c *SkillController) CreateSource(ctx *gin.Context, body *models.SourceInput) (*models.Source, error) {
-	return c.Service.CreateSource(ctx.Request.Context(), *body)
+func (c *SkillController) CreateSource(_ http.ResponseWriter, r *http.Request, body *models.SourceInput) (*models.Source, error) {
+	return c.Service.CreateSource(r.Context(), *body)
 }
 
 // ListOrganisations handles GET /organisations
-func (c *SkillController) ListOrganisations(ctx *gin.Context, p *models.ListParams) ([]models.Organisation, error) {
+func (c *SkillController) ListOrganisations(w http.ResponseWriter, r *http.Request, p *models.ListParams) ([]models.Organisation, error) {
 	p.Page, p.PerPage = normalizePagination(p.Page, p.PerPage)
-	orgs, pagination, err := c.Service.ListOrganisations(ctx.Request.Context(), p)
+	orgs, pagination, err := c.Service.ListOrganisations(r.Context(), p)
 	if err != nil {
 		return nil, err
 	}
-	commonpagination.SetHeaders(ctx.Request, ctx.Header, pagination)
+	commonpagination.SetHeaders(r, w.Header().Set, pagination)
 	return orgs, nil
 }
 
 // CreateOrganisation handles POST /organisations
-func (c *SkillController) CreateOrganisation(ctx *gin.Context, body *models.Organisation) (*models.Organisation, error) {
-	return c.Service.CreateOrganisation(ctx.Request.Context(), body)
+func (c *SkillController) CreateOrganisation(_ http.ResponseWriter, r *http.Request, body *models.Organisation) (*models.Organisation, error) {
+	return c.Service.CreateOrganisation(r.Context(), body)
 }
 
 func normalizePagination(page, perPage int) (int, int) {
