@@ -12,8 +12,8 @@ package models
 import (
 	"time"
 
-	commonfilters "github.com/developer-overheid-nl/don-register-common/filters"
-	commonpagination "github.com/developer-overheid-nl/don-register-common/pagination"
+	commonfilters "github.com/developer-overheid-nl/don-register-common/v2/filters"
+	commonpagination "github.com/developer-overheid-nl/don-register-common/v2/pagination"
 )
 
 // SourceType bepaalt hoe een bron geharvest wordt.
@@ -140,36 +140,37 @@ type MarketplaceRef struct {
 }
 
 // SourceInput registreert een bron. Harvesten gebeurt door de harvest-job.
+// Inlezen en valideren van requests staat in pkg/skill_client/binding.go.
 type SourceInput struct {
-	Type            SourceType `json:"type" binding:"required,oneof=marketplace plugin skill"`
-	Url             string     `json:"url" binding:"required,url"`
-	OrganisationUri string     `json:"organisationUri" binding:"required,url"`
+	Type            SourceType `json:"type"`
+	Url             string     `json:"url"`
+	OrganisationUri string     `json:"organisationUri"`
 }
 
 type IdParams struct {
-	Id string `path:"id"`
+	Id string
 }
 
 type ListParams struct {
-	Page    int `query:"page" validate:"omitempty,min=1"`
-	PerPage int `query:"perPage" validate:"omitempty,min=1,max=100"`
+	Page    int
+	PerPage int
 }
 
 type ListSkillsParams struct {
-	Page    int `query:"page" validate:"omitempty,min=1"`
-	PerPage int `query:"perPage" validate:"omitempty,min=1,max=100"`
+	Page    int
+	PerPage int
 	SkillFiltersParams
 }
 
 type SkillFiltersParams struct {
-	Query        string   `query:"q"`
-	Plugin       []string `query:"plugin"`
-	Source       []string `query:"source"`
-	Organisation []string `query:"organisation"`
+	Query        string
+	Plugin       []string
+	Source       []string
+	Organisation []string
 }
 
 type Organisation struct {
-	Uri   string `gorm:"column:uri;primaryKey" json:"uri" binding:"required,url"`
+	Uri   string `gorm:"column:uri;primaryKey" json:"uri"`
 	Label string `gorm:"column:label" json:"label"`
 }
 

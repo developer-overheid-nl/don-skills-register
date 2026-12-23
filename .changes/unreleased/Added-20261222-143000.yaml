@@ -1,0 +1,3 @@
+kind: Added
+body: 'Contracttests voor alle routes (`TestContract`, 103 cases: status, headers en body, incl. foutgevallen, CORS en 404/405) en een check dat requests en `api/openapi.json` het eens zijn (`TestRequestsMatchOpenAPI`). Daarmee is de API zonder gedragswijziging omgezet van gin + fizz + tonic naar `net/http` (`http.ServeMux`), op één uitzondering na: een te grote body geeft 413 in plaats van 400; `api/openapi.json` blijft het contract en wordt ongewijzigd geserveerd. gin, fizz, tonic, validator en gin-contrib/cors zijn geen dependency meer; de binary is ongeveer de helft kleiner. Routing, CORS, request-logging en het binden van requests komen uit het pakket `httpserver` van don-register-common v2.'
+time: 2026-12-22T14:30:00.000000+01:00

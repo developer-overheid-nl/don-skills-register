@@ -4,8 +4,8 @@ import (
 	"context"
 	"strings"
 
-	commonhttpclient "github.com/developer-overheid-nl/don-register-common/httpclient"
-	commontypesense "github.com/developer-overheid-nl/don-register-common/typesense"
+	commonhttpclient "github.com/developer-overheid-nl/don-register-common/v2/httpclient"
+	commontypesense "github.com/developer-overheid-nl/don-register-common/v2/typesense"
 	"github.com/developer-overheid-nl/don-skills-register/pkg/skill_client/models"
 )
 

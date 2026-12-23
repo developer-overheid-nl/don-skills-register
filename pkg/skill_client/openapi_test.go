@@ -2,9 +2,7 @@ package skill_client_test
 
 import (
 	"encoding/json"
-	"net/http"
 	"os"
-	"regexp"
 	"sort"
 	"strings"
 	"testing"
@@ -35,14 +33,7 @@ func TestOpenAPIMatchesRoutes(t *testing.T) {
 		}
 	}
 
-	param := regexp.MustCompile(`:([A-Za-z]+)`)
-	var served []string
-	for _, r := range api.NewRouter("0.1.0", handler.NewSkillController(nil)).Engine().Routes() {
-		if r.Method == http.MethodHead {
-			continue // gin.StaticFile registreert ook HEAD
-		}
-		served = append(served, r.Method+" "+param.ReplaceAllString(r.Path, "{$1}"))
-	}
+	served := api.NewRouter("0.1.0", handler.NewSkillController(nil)).Routes()
 
 	require.NotEmpty(t, served)
 	sort.Strings(documented)

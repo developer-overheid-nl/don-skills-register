@@ -15,7 +15,6 @@ import (
 	"github.com/developer-overheid-nl/don-skills-register/pkg/skill_client/models"
 	"github.com/developer-overheid-nl/don-skills-register/pkg/skill_client/repositories"
 	"github.com/developer-overheid-nl/don-skills-register/pkg/skill_client/services"
-	"github.com/gin-gonic/gin"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 	"gorm.io/driver/sqlite"
@@ -57,7 +56,6 @@ func strPtr(s string) *string { return &s }
 
 func setup(t *testing.T, h *stubHarvester) (http.Handler, *services.SkillService) {
 	t.Helper()
-	gin.SetMode(gin.TestMode)
 	t.Setenv("ENABLE_TYPESENSE", "false")
 
 	db, err := gorm.Open(sqlite.Open("file::memory:"), &gorm.Config{})
