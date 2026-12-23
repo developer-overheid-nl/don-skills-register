@@ -36,7 +36,6 @@ var knownRequestDeviations = map[string]string{
 	"source url geen url":    "format: uri wordt door de validator niet afgedwongen",
 	"source url zonder host": "idem",
 	"source gitlab":          "alleen github.com wordt ondersteund",
-	"source body te groot":   "maximaal 256 KiB",
 }
 
 // TestRequestsMatchOpenAPI controleert per contractcase dat de OAS en de

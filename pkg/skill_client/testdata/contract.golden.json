@@ -1887,7 +1887,7 @@
     "body": "{\"id\":\"\u003cuuid\u003e\",\"type\":\"skill\",\"url\":\"https://github.com/org/losse-skill\",\"name\":\"org/losse-skill\",\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},\"createdAt\":\"\u003ctime\u003e\"}"
   },
   "source body te groot": {
-    "status": 400,
+    "status": 413,
     "headers": {
       "Api-Version": [
         "0.1.0"
@@ -1902,7 +1902,7 @@
         "\u003ctime\u003e"
       ]
     },
-    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: error parsing request body: http: request body too large\",\"errors\":[{\"in\":\"body\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: error parsing request body: http: request body too large\"}]}"
+    "body": "{\"title\":\"Request body too large\",\"status\":413,\"detail\":\"The request body must not exceed 262144 bytes.\"}"
   },
   "source dubbel": {
     "status": 409,
